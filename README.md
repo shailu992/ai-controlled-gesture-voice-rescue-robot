@@ -37,6 +37,10 @@ ai-controlled-gesture-voice-rescue-robot/
 │   ├── safezone.png
 │   └── map.png
 │
+├── videos/
+|    ├── Demo1_gesture.mp4
+│    └── Demo1_voice.mp4
+|
 ├── sounds/
 │   ├── button-click.mp3
 │   ├── loading-sweep.mp3
@@ -87,9 +91,9 @@ python main1.py
 
 ## 🎥 Demo Video
 
-https://github.com/shailu992/ai-controlled-gesture-voice-rescue-robot/tree/main/videos/Demo1_gesture.mp4
+[Watch Demo Video](https://github.com/shailu992/ai-controlled-gesture-voice-rescue-robot/blob/main/videos/Demo1_gesture.mp4)
 
-https://github.com/shailu992/ai-controlled-gesture-voice-rescue-robot/tree/main/videos/Demo1_voice.mp4
+[Watch Demo Video](https://raw.githubusercontent.com/shailu992/ai-controlled-gesture-voice-rescue-robot/main/videos/Demo1_voice.mp4)
 
 ---
 
