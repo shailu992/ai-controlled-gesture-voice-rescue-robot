@@ -27,6 +27,7 @@ This project is an AI-powered rescue robot system that combines voice commands, 
 ---
 
 ## 📁 Project Structure
+```
 ai-controlled-gesture-voice-rescue-robot/
 │
 ├── images/
@@ -47,7 +48,7 @@ ai-controlled-gesture-voice-rescue-robot/
 ├── gesture_instructions.py
 ├── voice_instructions.py
 └── README.md
-
+```
 
 ---
 
@@ -86,9 +87,9 @@ python main1.py
 
 ## 🎥 Demo Video
 
-https://raw.githubusercontent.com/USERNAME/REPO/main/videos/demo1_gesture.mp4
+https://github.com/shailu992/ai-controlled-gesture-voice-rescue-robot/tree/main/videos/Demo1_gesture.mp4
 
-https://raw.githubusercontent.com/USERNAME/REPO/main/videos/demo1_voice.mp4
+https://github.com/shailu992/ai-controlled-gesture-voice-rescue-robot/tree/main/videos/Demo1_voice.mp4
 
 ---
 
